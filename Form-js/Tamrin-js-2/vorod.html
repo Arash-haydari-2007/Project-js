@@ -1,0 +1,133 @@
+
+<!DOCTYPE HTML>
+<html lang="fa">
+<head>
+    <title>تمرین شماره 4</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="style-vorod.css">
+</head>
+
+<body>
+    <div id="div-contener-chang-form">
+        
+    
+
+    <!-- ------------------------------vorod---------------------------- -->
+<div class="vorod">
+    <div class="div-chang-form">
+        <button type="button" class="Btn-chang-vorod active"
+            onclick="showvorod()">
+            Login-ورود
+        </button>
+        <button type="button" class="Btn-chang-sabt"
+            onclick="showsabt()">
+            Sign in-ثبت نام
+        </button>
+        </div>
+
+    <form action="#" method="POST">
+        <fieldset class="inputfieldst">
+            <legend>نام کاربری</legend>
+            <input
+                type="text" required
+                id="userv"
+                placeholder="نام کاربری خود را وارد کنید"
+            >
+        </fieldset>
+
+        <fieldset class="inputfieldst">
+            <legend>رمز عبور</legend>
+            <input
+                type="password" required
+                id="pasv"
+                placeholder="رمز عبور خود را وارد کنید"
+            >
+        </fieldset>
+
+        <a href="#">رمز عبور خود را فراموش کرده اید؟</a><br>
+
+        <button type="submit" class="form-button">ورود</button>
+
+    </form>
+</div>
+    <!-- ------------------------------sabt---------------------------- -->
+<div class="sabt">
+    <div class="div-chang-form">
+        <button type="button" class="Btn-chang-vorod active"
+            onclick="showvorod()">
+            Login-ورود
+        </button>
+        <button type="button" class="Btn-chang-sabt"
+            onclick="showsabt()">
+            Sign in-ثبت نام
+        </button>
+        </div>
+
+        <form action="#" method="POST">
+          <fieldset class="inputfieldst">
+            <legend id="emailfiel">ایمیل</legend>
+            <input
+                type="email" required
+                id="emailinput"
+                placeholder="ایمیل خود را وارد کنید"
+            >
+        </fieldset>
+
+        <fieldset class="inputfieldst">
+            <legend>شماره تلفن</legend>
+            <input
+                type="tel" required
+                id="numberphon"
+                placeholder="شماره تلفن خود را وارد کنید"
+            >
+        </fieldset>
+        <div class="div-cod-taed">
+            <button type="button" id="bottoncod">دریافت کد</button>
+            
+        <fieldset class="code-field">
+            <legend>کد تایید</legend>
+            <input type="text" id="codt" 
+            placeholder="کد تایید را وارد کنید" required >
+        </fieldset>
+        </div>
+
+        <fieldset class="inputfieldst">
+            <legend>نام کاربری</legend>
+            <input
+                type="text" required
+                id="usersabt"
+                placeholder="نام کاربری خود را وارد کنید"
+            >
+        </fieldset>
+
+        <fieldset class="inputfieldst">
+            <legend>رمز عبور</legend>
+            <input
+                type="password" required
+                id="passabt"
+                placeholder="رمز عبور خود را وارد کنید"
+            >
+        </fieldset>
+
+        <fieldset class="inputfieldst">
+            <legend>تکرار رمز عبور</legend>
+            <input
+                type="password" required
+                id="passabt2"
+                placeholder="رمز عبور خود را تکرار کنید"
+            >
+        </fieldset>
+
+        <label class="check-label">
+            <input type="checkbox" id="checkbox1" required>
+            <b>اینجانب <a href="#">قوانین</a> را می‌پذیرم</b>
+        </label>
+
+        <button type="submit" class="form-button">ثبت نام</button>
+
+    </form>
+</div>
+    <script src="JavaScript.js"></script>
+
+</body>
+</html>

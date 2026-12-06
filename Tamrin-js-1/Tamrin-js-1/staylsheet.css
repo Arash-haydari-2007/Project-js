@@ -1,0 +1,27 @@
+.style-text{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    font-size: 40px;
+    gap: 4px;
+}
+.BT-Ajra{
+    height: 500px;
+    width: 100%;
+    margin-top: -80px;
+    text-align: center;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.BT-Ajra button {
+    width: 240px;
+    height: 50px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(255, 111, 0);
+    color: white;
+    font-size: 20px;
+}
